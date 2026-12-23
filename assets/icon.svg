@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="The letter S before a cursor">
+  <title>sherifabdlnaby</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3B3486"/>
+      <stop offset="1" stop-color="#1E1B4B"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <path d="M72 42c-4-9-12-13-22-13-13 0-22 7-22 17 0 24 46 12 46 36 0 11-10 17-23 17-12 0-21-5-24-14" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="88" y="80" width="16" height="25" rx="4" fill="#FFC145"/>
+</svg>
